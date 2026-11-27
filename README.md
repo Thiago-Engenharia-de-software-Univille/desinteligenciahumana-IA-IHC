@@ -32,3 +32,8 @@ slides, gere o PDF de novo com um servidor local rodando na pasta (`python3 -m h
 google-chrome --headless=new --no-pdf-header-footer --virtual-time-budget=6000 \
   --print-to-pdf=desinteligencia-humana.pdf http://127.0.0.1:8765/baixar.html
 ```
+
+## Licença
+
+Este projeto tem licença dupla: você pode usá-lo sob a **Apache 2.0** ([LICENSE-APACHE](LICENSE-APACHE))
+**ou** sob a **MIT** ([LICENSE-MIT](LICENSE-MIT)), como preferir.
