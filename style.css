@@ -257,6 +257,8 @@ body.visao-lista .cartao.ativo.destaque::after { content: "Abrir em tela cheia �
 .conteudo .nota { font-size: 16px; color: var(--apagado); font-style: italic; margin-top: 8px; }
 .conteudo .lead { font-size: 18px; margin-top: 14px; max-width: 980px; }
 .citacao { font-family: var(--serifa); font-size: 30px; line-height: 1.32; }
+.link-site { margin-top: 28px; padding-top: 16px; border-top: 1px solid var(--tinta); font-size: 18px; line-height: 1.45; max-width: 520px; }
+.link-site a { color: var(--vermelho); font-weight: 600; text-underline-offset: 3px; }
 
 /* ---------- Ilustrações mecânicas (mesmo traço do robô) ---------- */
 .c-ilustra-esq, .c-ilustra-dir { display: grid; padding: 0; }
