@@ -305,7 +305,7 @@ body.visao-lista .cartao.ativo.destaque::after { content: "Abrir em tela cheia โ
 .eng.buraco { fill: #d4d4d0; stroke-dasharray: 10 8; stroke-width: 4; }
 
 /* engrenagens giram sรณ no slide em foco */
-.gira { transform-box: fill-box; transform-origin: center; animation: girar var(--v, 20s) linear infinite; animation-play-state: paused; }
+.gira { transform-box: view-box; transform-origin: 0 0; /* gira no centro (0,0) da engrenagem */ animation: girar var(--v, 20s) linear infinite; animation-play-state: paused; }
 .gira.anti { animation-direction: reverse; }
 .cartao.ativo .gira { animation-play-state: running; }
 @keyframes girar { to { rotate: 360deg; } }
