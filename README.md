@@ -15,6 +15,15 @@ Site estático: abra `index.html` no navegador (funciona offline) ou publique a 
 | F | tela cheia |
 | Home / End | primeiro / último slide |
 
+## Duas versões
+
+- `index.html` — **resumida**, para apresentar: pouco texto, uma ideia por slide. Cada slide tem uma etiqueta
+  "ver completo ↗" que abre o mesmo slide em `completo.html#N`.
+- `completo.html` — **completa**, com todo o texto do trabalho. O botão "Resumo" volta para a resumida.
+
+As duas usam o mesmo `app.js` e `style.css` (mesmas animações). Ao mudar um slide, mude nas duas;
+o número do slide (`#N`) precisa bater entre elas. O PDF (`baixar.html`) é gerado a partir da versão completa.
+
 As seções à esquerda, os itens do Sumário, a lista da direita e os cartões vizinhos são clicáveis.
 A URL guarda o slide atual (`index.html#6`).
 

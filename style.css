@@ -444,6 +444,27 @@ body.visao-lista .cartao.ativo.destaque::after { content: "Abrir em tela cheia ‚
 .refs { columns: 2; column-gap: 48px; margin-top: 24px; position: relative; }
 .refs p { font-size: 13.5px; line-height: 1.42; margin-bottom: 11px; break-inside: avoid; overflow-wrap: anywhere; }
 
+/* Vers√£o resumida (index.html): pouco texto, letra grande; o detalhe fica em completo.html */
+.conteudo .destaque-curto { font-family: var(--serifa); font-size: 46px; line-height: 1.15; }
+.destaque-curto em, .citacao em { font-style: normal; color: var(--vermelho); }
+.nota-curta { margin-top: 18px; font-size: 20px; color: var(--apagado); letter-spacing: .02em; }
+.colunas3 .curta { gap: 18px; }
+.colunas3 .curta li { font-size: 24px; line-height: 1.25; }
+.problemas.curta b { font-size: 24px; }
+.perguntas.curta { grid-template-rows: repeat(2, 1fr); height: 300px; }
+.perguntas.curta li { font-family: var(--serifa); font-size: 30px; }
+.refs-curtas { list-style: none; columns: 3; column-gap: 40px; margin-top: 30px; border-top: 2px solid var(--tinta); padding-top: 18px; }
+.refs-curtas li { font-size: 22px; line-height: 1.3; margin-bottom: 16px; break-inside: avoid; }
+.refs-curtas i { font-style: normal; color: var(--apagado); margin-left: 4px; }
+.ver-completo {
+  position: absolute; right: 72px; top: 30px; z-index: 6;
+  padding: 10px 16px; background: #fff; border: 2px solid var(--tinta); box-shadow: 4px 4px 0 var(--tinta);
+  font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;
+  color: var(--tinta); text-decoration: none;
+}
+.c-ilustra-dir .ver-completo, .eng-canto ~ .ver-completo { right: auto; left: 72px; }
+.ver-completo:hover { background: var(--vermelho); color: #fff; }
+
 /* ---------- Lista da direita ---------- */
 #lista {
   position: absolute; z-index: 20;

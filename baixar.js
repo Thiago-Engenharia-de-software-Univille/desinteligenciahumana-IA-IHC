@@ -1,4 +1,4 @@
-// Monta as páginas do PDF a partir dos próprios slides do index.html (sem duplicar conteúdo)
+// Monta as páginas do PDF a partir dos slides da versão completa (completo.html) (sem duplicar conteúdo)
 (async () => {
   const BASE_W = 1200;
   const destino = document.getElementById('paginas');
@@ -8,7 +8,7 @@
 
   let doc;
   try {
-    const resposta = await fetch('index.html');
+    const resposta = await fetch('completo.html');
     doc = new DOMParser().parseFromString(await resposta.text(), 'text/html');
   } catch {
     document.getElementById('aviso').hidden = false;
