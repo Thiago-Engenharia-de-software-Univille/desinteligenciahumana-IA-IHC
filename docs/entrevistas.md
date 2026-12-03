@@ -83,7 +83,9 @@ Exemplos de terceiros que ele contou:
 
 ---
 
-## 2. Alexandre Martins Costa — CTO, Alva Personal Care
+## 2. Alexandre Klostermann — CTO, Alva Personal Care
+
+Fonte: transcrições automáticas `track2` (entrevista) e `track3` (final: como a IA ajudaria o estudante e recado para iniciantes). A transcrição automática escreveu o sobrenome como "Martins Costa".
 
 **Perfil:** CTO. Faz a gestão do time de desenvolvimento, a arquitetura e as integrações entre sistemas. Curso técnico em eletrônica (2004/05), depois Sistemas de Informação; trabalha em TI desde 2008/09. Teve empresa própria de 2009 a 2024, quando vendeu (nomes das empresas a conferir no áudio). Stack preferida: Python/Django e Next; diz ser "agnóstico" quanto à linguagem. Aprendeu a programar antes da IA generativa (Assembly/PIC, Arduino, CLP) e começou a usar IA para código em 2022/23.
 
@@ -159,3 +161,82 @@ Conselho: pedir à IA que explique cada passo ("explique o que você fez, como f
 - **Os dois veem nos outros a confiança cega:** a "dengue" e a mensagem de aniversário (Gabriel); os dados entregues sem ler (Alexandre).
 - **Os dois recomendam aprender a base antes de delegar:** "entendam os conceitos básicos" (Gabriel); "o mestre de obras que nunca levantou um tijolo" (Alexandre).
 - **Os dois cairiam muito em produtividade sem a IA, mas conseguiriam continuar.**
+
+---
+
+# Estudantes
+
+## Roteiro usado nas entrevistas com estudantes
+
+As entrevistas com estudantes que chegaram até agora usam 5 perguntas, e não as 8 do slide 10. Por isso cada uma tem um mapa **[deduzido]** para o roteiro do slide.
+
+1. Você já fez algum uso de IA e, se sim, como você vê que ela atua na sua rotina de estudo e de seus conhecidos?
+2. Você sente ou vê que o seu raciocínio e sua criatividade ficaram mais ou menos apurados após o uso contínuo de IA?
+3. Você vê ou sente dificuldade para a realização de um trabalho ou pesquisa após o uso contínuo de IA?
+4. Você confia totalmente na IA como fonte de informação?
+5. Se você conseguisse resolver a maneira em que a IA desse a resposta de uma pergunta de um modo que não seja direto, como você faria?
+
+---
+
+## 3. Eduardo — 20 anos, estudante
+
+**Perfil:** homem, 20 anos. Curso e instituição não informados.
+
+**Uso de IA:** diário, para tirar dúvidas e pesquisar coisas rapidamente. Acha muito útil, mas "não dá para confiar 100%", porque ela às vezes erra. **[dito]**
+
+**Raciocínio e criatividade:** sente que o raciocínio ficou **mais lento** e a criatividade **diminuiu** por causa do uso contínuo e da dependência. Sem a IA, demora mais para processar e ter ideias novas. Observa que hoje as pessoas estão "terceirizando o pensamento e a criatividade". **[dito]**
+
+**Trabalhos e pesquisas:** usa a IA, mas sempre faz uma checagem rápida na internet para ver se os fatos são verdadeiros e atuais. Diz que muita gente usa de forma impulsiva, só com Ctrl+C e Ctrl+V, sem conferir. **[dito]**
+
+**Confia totalmente?** Não. Aceita a informação de início, mas verifica depois. **[dito]**
+
+**Como a IA deveria responder sem ser direta:** a resposta seria construída a partir de um contexto dado pelo próprio usuário: a IA "aprende" o assunto com o que ele ensinou e responde com base nisso. **[dito]**
+
+**Falas para citar:**
+- "As pessoas estão terceirizando o pensamento e a criatividade."
+- Ctrl+C e Ctrl+V sem conferir (o uso impulsivo que ele vê nos outros).
+
+**Mapa para o roteiro dos slides (8 perguntas): [deduzido]**
+| # | Pergunta do slide | Resposta |
+|---|---|---|
+| 1 | Frequência | Diária |
+| 2 | Para que usa | Tirar dúvidas e pesquisar rápido; trabalhos e pesquisas |
+| 3 | Confere? Como? | Sim, checagem rápida na internet |
+| 4 | Entregou algo feito quase todo pela IA | Não perguntado |
+| 5 | Dificuldade de começar sem IA | Sim: demora mais para processar e ter ideias |
+| 6 | Mudou o jeito de pensar | Sim: raciocínio mais lento, menos criatividade |
+| 7 | Instituição explicou uso | Não perguntado |
+| 8 | Como ajudar a pensar sozinho | Responder a partir do contexto que o próprio usuário ensina |
+
+---
+
+## 4. Gabriel, estudante de Sistemas
+
+**Perfil:** estuda Sistemas. Idade e instituição não informadas. Não confundir com Gabriel Nunes (profissional, entrevista 1).
+
+**Uso de IA:** "Eu faço uso de IA todo dia." Diz que ela "amplifica meu poder de estudo", porque aponta caminhos novos mais rápido do que ele acharia sozinho, e que o torna "mais eficiente". **[dito]**
+
+**Raciocínio e criatividade:** "mais ou menos apurado". Diz que precisa se cuidar para não se acostumar com as respostas prontas. Montar o raciocínio junto com a IA, ou a partir do que ela monta, é o que o impede de ficar "muito mais preguiçoso e menos apurado". **[dito]**
+
+**Trabalhos e pesquisas:** não sente dificuldade, "justamente porque busco esse cuidado de não me deixar levar só pelo que a IA diz". Faz um "exercício mental" para que a dificuldade não apareça. **[dito]**
+
+**Confia totalmente?** "Não, não confio." Explica que um LLM gera palavras estatisticamente, então nem sempre o que ele diz corresponde à fonte que consultou: "a gente tem que verificar". **[dito]**
+
+**Como a IA deveria responder sem ser direta:** "a chave é a conferência de fontes": pedir que a IA diga a fonte e validar em outras, como livros, outras pessoas e outras pesquisas na internet. "Nunca parto do princípio de que ela respondeu e está tudo certo." Para ele, o hábito de criticar dá "outro olhar". **[dito]** Ele respondeu como o estudante deve usar a IA, não como a IA deveria responder. **[deduzido]**
+
+**Falas para citar:**
+- "Ela amplifica meu poder de estudo."
+- "Se eu não fizer nada, provavelmente me tornaria muito mais preguiçoso e menos apurado."
+- "Nunca parto do princípio de que ela respondeu e está tudo certo."
+
+**Mapa para o roteiro dos slides (8 perguntas): [deduzido]**
+| # | Pergunta do slide | Resposta |
+|---|---|---|
+| 1 | Frequência | Diária |
+| 2 | Para que usa | Estudar, achar caminhos novos |
+| 3 | Confere? Como? | Sim: pede a fonte e cruza com livros, pessoas e internet |
+| 4 | Entregou algo feito quase todo pela IA | Não perguntado |
+| 5 | Dificuldade de começar sem IA | Não, porque se cuida |
+| 6 | Mudou o jeito de pensar | Risco reconhecido: sem esforço, ficaria mais preguiçoso |
+| 7 | Instituição explicou uso | Não perguntado |
+| 8 | Como ajudar a pensar sozinho | Conferir fontes; pensar junto com a IA, não só copiar |
